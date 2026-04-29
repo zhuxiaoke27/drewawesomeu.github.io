@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AwesomeU 隐私政策</title>
+    <style>
+        :root { --bg: #fff; --text: #1a1a1a; --secondary: #666; --accent: #007AFF; --border: #e5e5e5; }
+        @media (prefers-color-scheme: dark) { :root { --bg: #1a1a1a; --text: #f5f5f5; --secondary: #999; --border: #333; } }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, "Helvetica Neue", sans-serif; background: var(--bg); color: var(--text); line-height: 1.8; padding: 20px; max-width: 720px; margin: 0 auto; }
+        h1 { font-size: 1.5rem; margin-bottom: 8px; }
+        h2 { font-size: 1.2rem; margin-top: 32px; margin-bottom: 12px; padding-bottom: 4px; border-bottom: 1px solid var(--border); }
+        h3 { font-size: 1rem; margin-top: 20px; margin-bottom: 8px; }
+        p { margin-bottom: 12px; }
+        .meta { color: var(--secondary); font-size: 0.85rem; margin-bottom: 24px; }
+        ul { margin: 8px 0 16px 20px; }
+        li { margin-bottom: 6px; }
+        strong { font-weight: 600; }
+        .highlight { background: rgba(0,122,255,0.08); border-left: 3px solid var(--accent); padding: 12px 16px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        table { width: 100%; border-collapse: collapse; margin: 12px 0; }
+        th, td { text-align: left; padding: 8px; border-bottom: 1px solid var(--border); }
+    </style>
+</head>
+<body>
+
+<h1>AwesomeU 隐私政策</h1>
+<p class="meta">生效日期：2026年5月1日 | 最后更新：2026年5月1日</p>
+
+<p>欢迎使用 AwesomeU（以下简称"本应用"）。我们深知个人隐私的重要性，尤其是涉及健康数据时。本隐私政策旨在帮助您了解我们收集哪些数据、为什么收集、以及您如何管理自己的信息。</p>
+
+<div class="highlight">
+<strong>核心承诺：</strong>您的原始健康数据（运动记录、心率、步数等）永远不会离开您的设备。我们不会将原始健康数据上传到任何服务器。
+</div>
+
+<h2>1. 我们收集的信息</h2>
+
+<h3>1.1 仅在设备本地处理的健康数据</h3>
+<p>本应用通过 Apple HealthKit 框架读取以下数据，<strong>仅在您的 iPhone 本地进行计算</strong>：</p>
+<ul>
+    <li><strong>运动数据</strong>：跑步、骑行、游泳等运动类型、时长、距离</li>
+    <li><strong>活跃能量</strong>：运动消耗的卡路里</li>
+    <li><strong>心率数据</strong>：运动时的心率信息（用于计算训练强度区间）</li>
+    <li><strong>步数</strong>：每日步数统计</li>
+    <li><strong>睡眠数据</strong>：睡眠时长与深度睡眠比例（仅用于游戏内角色恢复计算）</li>
+    <li><strong>力量训练数据</strong>：您手动输入的重量、组数、次数</li>
+</ul>
+<p>以上所有数据通过 iOS 原生的 SwiftData 框架存储在您的设备本地，不经过任何网络传输。</p>
+
+<h3>1.2 应用使用数据（匿名）</h3>
+<p>我们使用 Firebase Analytics 收集以下<strong>匿名化</strong>的使用统计信息：</p>
+<ul>
+    <li>应用启动次数与来源（冷启动/热启动）</li>
+    <li>训练记录同步事件（训练类型、获得的XP数值范围）</li>
+    <li>角色升级事件（属性类型、新等级）</li>
+    <li>页面浏览情况（角色页停留时长等）</li>
+    <li>分享卡片点击事件</li>
+</ul>
+<p>这些数据不包含您的姓名、联系方式或任何可识别个人身份的信息。Firebase Analytics 使用的是不可逆的匿名标识符。</p>
+
+<h3>1.3 崩溃报告</h3>
+<p>我们使用 Firebase Crashlytics 收集应用崩溃时的设备信息与错误日志，以便快速定位和修复问题。崩溃报告包含设备型号、操作系统版本、崩溃堆栈等技术信息，不包含您的个人数据。</p>
+
+<h3>1.4 本地存储的偏好设置</h3>
+<p>应用使用 iOS 标准的 UserDefaults 存储您的偏好设置，例如：</p>
+<ul>
+    <li>HealthKit 授权状态</li>
+    <li>上次数据同步时间</li>
+    <li>每日结算完成状态</li>
+</ul>
+
+<h2>2. 我们不收集的信息</h2>
+
+<div class="highlight">
+我们<strong>明确不收集</strong>以下信息：
+<ul>
+    <li>您的真实姓名、身份证号</li>
+    <li>手机号码（社交功能上线前无需注册）</li>
+    <li>精确地理位置</li>
+    <li>通讯录或联系人信息</li>
+    <li>照片（分享卡片仅生成图片保存到相册，不上传至服务器）</li>
+    <li>任何原始健康数据的网络传输</li>
+</ul>
+</div>
+
+<h2>3. 数据如何使用</h2>
+
+<p>您的数据仅用于以下目的：</p>
+<ul>
+    <li><strong>游戏化体验</strong>：将运动数据转化为角色属性（力量、体力、敏捷等），提供角色成长反馈</li>
+    <li><strong>成就判定</strong>：根据运动记录解锁成就和称号</li>
+    <li><strong>个性化推荐</strong>：根据训练历史生成每日任务建议</li>
+    <li><strong>应用改进</strong>：通过匿名使用统计了解功能使用情况，优化产品体验</li>
+    <li><strong>稳定性保障</strong>：通过崩溃报告快速修复技术问题</li>
+</ul>
+
+<h2>4. 数据存储与安全</h2>
+
+<h3>4.1 本地存储</h3>
+<p>所有健康数据均通过 SwiftData 框架存储在您的 iPhone 本地。iOS 的全盘加密机制为这些数据提供了硬件级别的保护。卸载应用将永久删除所有本地数据。</p>
+
+<h3>4.2 第三方服务</h3>
+<table>
+    <tr>
+        <th>服务</th>
+        <th>用途</th>
+        <th>数据类型</th>
+    </tr>
+    <tr>
+        <td>Firebase Analytics</td>
+        <td>匿名使用统计</td>
+        <td>设备型号、系统版本、匿名ID</td>
+    </tr>
+    <tr>
+        <td>Firebase Crashlytics</td>
+        <td>崩溃监控</td>
+        <td>崩溃堆栈、设备信息</td>
+    </tr>
+    <tr>
+        <td>Apple HealthKit</td>
+        <td>健康数据读取</td>
+        <td>运动、心率、步数、睡眠（仅本地）</td>
+    </tr>
+</table>
+
+<h3>4.3 安全措施</h3>
+<ul>
+    <li>所有网络通信使用 HTTPS/TLS 加密</li>
+    <li>健康数据不经过任何网络传输，完全在设备本地处理</li>
+    <li>应用遵循 iOS 最小权限原则，仅请求必要的系统权限</li>
+    <li>不使用任何第三方广告追踪 SDK</li>
+</ul>
+
+<h2>5. HealthKit 数据使用声明</h2>
+
+<p>本应用使用 Apple HealthKit 框架的以下功能：</p>
+<ul>
+    <li><strong>读取权限</strong>：运动记录、步数、活跃能量、心率、距离、睡眠分析</li>
+    <li><strong>写入权限</strong>：无。本应用不会向 HealthKit 写入任何数据</li>
+    <li><strong>后台同步</strong>：启用 HKObserverQuery 以在检测到新运动数据时自动同步</li>
+</ul>
+
+<p>本应用遵守 Apple 的 HealthKit 使用准则：</p>
+<ul>
+    <li>HealthKit 数据仅用于应用核心功能（运动游戏化体验）</li>
+    <li>不会将 HealthKit 数据用于广告或定向营销</li>
+    <li>不会将 HealthKit 数据出售给第三方</li>
+    <li>未经您的明确同意，不会向任何第三方披露 HealthKit 数据</li>
+</ul>
+
+<h2>6. 您的权利</h2>
+
+<p>作为用户，您享有以下权利：</p>
+<ul>
+    <li><strong>授权管理</strong>：您可以随时在 iOS「设置 > 隐私与安全性 > 健康与健身」中撤销 HealthKit 授权</li>
+    <li><strong>数据删除</strong>：卸载应用即可删除所有本地存储的数据</li>
+    <li><strong>匿名数据</strong>：Firebase Analytics 收集的是匿名统计信息，无法关联到您的个人身份</li>
+</ul>
+
+<h2>7. 儿童隐私</h2>
+
+<p>本应用面向所有年龄段的用户设计，不针对 13 岁以下儿童特别运营。我们不会有意收集儿童的个人信息。如果您是家长或监护人，发现您的孩子未经授权使用了本应用，请联系我们。</p>
+
+<h2>8. 数据保留</h2>
+
+<ul>
+    <li><strong>本地健康数据</strong>：保留在您的设备上，直到您卸载应用</li>
+    <li><strong>匿名分析数据</strong>：Firebase Analytics 默认保留 14 个月后自动删除</li>
+    <li><strong>崩溃报告</strong>：Firebase Crashlytics 保留 90 天</li>
+</ul>
+
+<h2>9. 隐私政策的变更</h2>
+
+<p>我们可能会不时更新本隐私政策。重大变更将通过应用内通知或其他方式告知您。继续使用本应用即表示您同意修订后的隐私政策。</p>
+
+<h2>10. 联系我们</h2>
+
+<p>如果您对本隐私政策有任何疑问、意见或建议，请通过以下方式联系我们：</p>
+<ul>
+    <li>邮箱：awesomeu.app@gmail.com</li>
+</ul>
+
+<p style="margin-top: 32px; color: var(--secondary); font-size: 0.85rem;">本隐私政策适用于 AwesomeU iOS 应用当前版本。社交功能（排行榜、好友系统）上线时将更新本政策。</p>
+
+</body>
+</html>
